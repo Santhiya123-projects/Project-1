@@ -1,0 +1,180 @@
+/* ============================================================================
+   Royal Spice — Responsive Layout Breakpoints
+   ============================================================================ */
+
+@media (max-width: 1199.98px) {
+  .rs-nav-links .nav-link {
+    padding: 8px 8px !important;
+    font-size: 0.86rem;
+  }
+
+  .rs-hero-title {
+    font-size: clamp(2.3rem, 4.6vw, 3.6rem);
+  }
+}
+
+@media (max-width: 991.98px) {
+  :root {
+    --rs-nav-height: 68px;
+  }
+
+  .rs-navbar-collapse {
+    margin-top: 14px;
+    padding: 18px 20px 22px;
+    border-radius: var(--rs-radius-md);
+    background: rgba(9, 15, 30, 0.98);
+    border: 1px solid rgba(212, 175, 95, 0.24);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.52);
+  }
+
+  .rs-nav-links {
+    gap: 2px;
+    margin-bottom: 14px;
+  }
+
+  .rs-nav-links .nav-link {
+    padding: 10px 6px !important;
+    border-bottom: 1px solid rgba(212, 175, 95, 0.08);
+  }
+
+  .rs-nav-links .nav-link::after {
+    display: none;
+  }
+
+  .rs-nav-actions {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .rs-nav-actions .btn-rs-gold {
+    flex: 1 1 auto;
+  }
+
+  .rs-hero {
+    min-height: 76vh;
+    padding: 60px 0 54px;
+  }
+
+  .rs-metric-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rs-metric-cell:nth-child(2) {
+    border-right: none;
+  }
+
+  .rs-metric-cell:nth-child(1),
+  .rs-metric-cell:nth-child(2) {
+    border-bottom: 1px solid rgba(212, 175, 95, 0.14);
+  }
+
+  .rs-section {
+    padding: 64px 0;
+  }
+
+  .rs-cart-item {
+    grid-template-columns: 76px minmax(0, 1fr) auto;
+    grid-template-areas:
+      "thumb info remove"
+      "qty qty price";
+    gap: 12px 14px;
+  }
+
+  .rs-cart-thumb {
+    grid-area: thumb;
+    width: 76px;
+    height: 60px;
+  }
+
+  .rs-cart-info {
+    grid-area: info;
+  }
+
+  .rs-cart-remove {
+    grid-area: remove;
+    justify-self: end;
+  }
+
+  .rs-cart-qty {
+    grid-area: qty;
+    justify-self: start;
+  }
+
+  .rs-cart-line-price {
+    grid-area: price;
+    justify-self: end;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .rs-page-hero {
+    padding: 56px 0 46px;
+  }
+
+  .rs-hero-scrim {
+    background:
+      linear-gradient(180deg, rgba(6, 11, 22, 0.86) 0%, rgba(16, 13, 34, 0.88) 55%, rgba(6, 11, 22, 0.96) 100%);
+  }
+
+  .rs-glass-panel,
+  .rs-glass-purple {
+    padding: 22px 18px;
+  }
+
+  .rs-timeline-item {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .rs-back-top {
+    left: 14px;
+    bottom: 16px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .rs-toast-container {
+    right: 14px;
+    bottom: 16px;
+    width: calc(100% - 76px);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .rs-metric-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .rs-metric-cell {
+    border-right: none;
+    border-bottom: 1px solid rgba(212, 175, 95, 0.14);
+    padding: 18px 20px;
+  }
+
+  .rs-metric-cell:last-child {
+    border-bottom: none;
+  }
+
+  .rs-hero-actions {
+    flex-direction: column;
+    align-items: stretch !important;
+  }
+
+  .rs-hero-actions .btn-rs-gold,
+  .rs-hero-actions .btn-rs-outline {
+    width: 100%;
+  }
+
+  .rs-filter-bar {
+    gap: 6px;
+  }
+
+  .rs-filter-btn {
+    padding: 8px 12px;
+    font-size: 0.82rem;
+  }
+
+  .rs-map-frame {
+    height: 290px;
+  }
+}

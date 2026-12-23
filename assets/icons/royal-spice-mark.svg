@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Royal Spice Emblem">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0d1528" stroke="#d4af5f" stroke-width="1.5"/>
+  <path d="M18 40L21 23L32 31L43 23L46 40H18Z" stroke="#d4af5f" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="21" cy="20" r="2" fill="#e7cb83"/>
+  <circle cx="32" cy="17" r="2.2" fill="#e7cb83"/>
+  <circle cx="43" cy="20" r="2" fill="#e7cb83"/>
+  <line x1="18" y1="45" x2="46" y2="45" stroke="#d4af5f" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
